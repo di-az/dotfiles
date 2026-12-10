@@ -72,3 +72,4 @@ profiles:
     - d_nvim
     - f_tmux.conf
     - d_zsh
+    - f_gitconfig
