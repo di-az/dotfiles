@@ -21,6 +21,7 @@
     lg = !"git lg1"
 	ls = !"git log --pretty=format: --name-only --diff-filter=A | sort - | sed '/^$/d'"
     s = status
+    ss = status --short
     d = diff
 [color]
 	branch = auto
