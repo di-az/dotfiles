@@ -195,5 +195,11 @@ source /usr/share/doc/fzf/examples/completion.bash
 export DENO_INSTALL="/home/diaz/.deno"
 export PATH="$DENO_INSTALL/bin:$PATH"
 
+# Use systemd-managed OpenSSH agent
+if [ -S "$XDG_RUNTIME_DIR/openssh_agent" ]; then
+    export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/openssh_agent"
+fi
+
 fastfetch
 
+eval "$(/home/diaz/.local/bin/mise activate bash)"
